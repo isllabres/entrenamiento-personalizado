@@ -1,6 +1,6 @@
 {
-  "battery": [],
-  "reason": "",
+  "battery": ["resting_hr_bpm", "cooper_m", "pushups_knees", "plank_s"],
+  "reason": "Objetivo de correr: 12 min para medir la resistencia de partida. Fuerza básica (flexiones de rodillas y plancha) tras 10 años sin entrenar.",
   "next_due": null,
   "level": {"endurance": null, "strength": null, "summary": ""},
   "results": []

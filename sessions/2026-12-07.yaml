@@ -1,0 +1,78 @@
+# Session · written by /plan as sessions/YYYY-MM-DD.yaml (coach/plan.md)
+# The athlete knows nothing about training: plain names and clear steps for every exercise.
+# Check: python3 scripts/coach.py check YYYY-MM-DD · HTML guide: python3 scripts/coach.py render YYYY-MM-DD
+# Careful: any text containing ": " goes in quotes.
+
+date: 2026-12-07
+title: Primera prueba
+type: test
+place: calle
+duration_min: 35
+effort: 8
+why: >-
+  Hoy no entrenamos: vemos desde dónde partes, para ajustar el plan a tu nivel real,
+  no al que tenías jugando al fútbol. Ven descansado, sin nada duro los 2 días antes.
+
+blocks:
+  - name: Al despertar (antes de salir de casa)
+    exercises:
+      - name: Frecuencia cardíaca en reposo
+        test: resting_hr_bpm
+        how:
+          - Al despertarte, antes de levantarte, quédate tumbado un minuto.
+          - Pon dos dedos en la muñeca (lado del pulgar) y cuenta los latidos durante 60 segundos.
+          - Haz esto 3 mañanas seguidas y anota la media.
+        notes: Si un día te sale 7 o más por encima de tu media, puede ser cansancio o estar incubando algo.
+
+  - name: Calentamiento
+    rest_after_s: 30
+    exercises:
+      - name: Caminar rápido
+        minutes: 5
+        effort: 3
+        how:
+          - Camina rápido, moviendo los brazos, en una calle llana.
+      - name: Movilidad de tobillos y rodillas
+        seconds: 60
+        how:
+          - Haz círculos con los tobillos, 10 hacia cada lado.
+          - Sube las rodillas al pecho, alternando, 10 veces cada una.
+
+  - name: Fuerza
+    exercises:
+      - name: Flexiones con las rodillas apoyadas
+        test: pushups_knees
+        rest_s: 180
+        how:
+          - Manos un poco más separadas que los hombros, rodillas apoyadas en el suelo.
+          - Baja hasta que el pecho quede a un puño del suelo y sube.
+          - Haz todas las que puedas seguidas, bien hechas, sin parar más de 2 segundos.
+        notes: Si en algún momento llegas a hacerlas con los pies en el suelo, lo cambiamos.
+      - name: Plancha
+        test: plank_s
+        stopwatch: true
+        rest_s: 180
+        how:
+          - Apóyate en los antebrazos y en las puntas de los pies, cuerpo recto como una tabla.
+          - Pon en marcha el cronómetro y aguanta, apretando el abdomen.
+          - Para si las caderas caen o suben, o si te molesta la espalda. Como máximo 2 minutos.
+
+  - name: Resistencia
+    exercises:
+      - name: 12 minutos corriendo o caminando
+        test: cooper_m
+        minutes: 12
+        how:
+          - En una calle llana donde puedas medir la distancia (con el móvil o el reloj).
+          - "Recorre la máxima distancia posible en 12 minutos: caminando rápido, corriendo, o mezclando ambas."
+          - Anota los metros que has hecho.
+        notes: Para si notas dolor en el pecho, mareo o falta de aire fuera de lo normal.
+
+  - name: Vuelta a la calma
+    exercises:
+      - name: Caminar despacio
+        minutes: 3-5
+        how:
+          - Camina despacio hasta que tu respiración vuelva a la normalidad.
+
+feedback:
