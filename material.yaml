@@ -2,8 +2,13 @@
 # Each place lists its actual equipment as "name: detail". No equipment = bodyweight only.
 # A fully equipped gym is written "gym: full".
 
-default:                # usual place
-places: {}
+default: calle
+places:
+  calle:
+    zapatillas de correr: nuevas
+  casa:
+    TRX:
+    elásticos: 1 suave, 1 media y 1 fuerte
 #  home:
 #    mat:
 #    resistance bands: light, medium and heavy

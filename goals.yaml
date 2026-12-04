@@ -2,19 +2,19 @@
 # One leads (main); the others come along (secondary).
 
 main:
-  goal:                 # in your own words: "run 5 km", "lose 5 kg", "move without back pain"
-  type:                 # endurance | strength | weight | health | mobility | sport
-  target:               # how we'll know you've got there (measurable if possible)
-  deadline:             # YYYY-MM-DD
-  why:                  # why it matters to you
+  goal: Correr 5 km sin pararme
+  type: endurance
+  target: Correr 5 km seguidos, sin parar
+  deadline: 2026-06-21
+  why: Me gusta correr
 
 secondary: []
 #  - goal: get a bit stronger
 #    type: strength
 
 availability:
-  days_per_week:
-  days: []              # mon tue wed thu fri sat sun
-  minutes_per_session:
-  time:                 # usual time, e.g. "07:30"
-  notes:                # variations: "on Sundays I have 60 min"
+  days_per_week: 3
+  days: [mon, wed, fri]  # mon tue wed thu fri sat sun
+  minutes_per_session: 30-45
+  time: a la hora de comer
+  notes: Los viernes, al salir de trabajar a las 15:00, puede hacer hasta 1h15
